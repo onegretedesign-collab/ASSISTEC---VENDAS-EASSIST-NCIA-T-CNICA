@@ -1,0 +1,6 @@
+{
+  "name": "Assistec Quirinópolis — Segurança Eletrônica & Gestão",
+  "description": "Site institucional, catálogo em tempo real, simulador de orçamento e painel administrativo completo da Assistec Quirinópolis (CFTV e Concertinas).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
