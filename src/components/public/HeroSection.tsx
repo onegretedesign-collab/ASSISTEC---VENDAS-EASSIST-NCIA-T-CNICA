@@ -127,18 +127,13 @@ export function HeroSection({
                 <span>Segurança Eletrônica · Quirinópolis - GO</span>
               </div>
 
-              {/* Prominent White Assistec Logo above headline (+40% larger) */}
-              <div className="pt-1 pb-1">
+              {/* Prominent White Assistec Logo (+40% larger) */}
+              <h1 className="pt-1 pb-2">
                 <img
                   src={PRODUCT_IMAGE_PRESETS.logoBranca}
-                  alt="Assistec Quirinópolis — Sistemas de Segurança"
-                  className="h-20 sm:h-[90px] lg:h-[100px] xl:h-[112px] w-auto max-w-full object-contain object-left drop-shadow-[0_8px_28px_rgba(2,132,199,0.3)]"
+                  alt="Assistec Quirinópolis — Segurança Eletrônica, CFTV e Concertinas"
+                  className="w-full max-w-[350px] sm:max-w-[460px] lg:max-w-[520px] xl:max-w-[580px] h-auto object-contain object-left drop-shadow-[0_10px_32px_rgba(2,132,199,0.32)]"
                 />
-              </div>
-
-              <h1 className="font-condensed text-2xl sm:text-[2rem] lg:text-[2.2rem] xl:text-[2.45rem] font-extrabold leading-[1.08] tracking-tight uppercase">
-                <span className="block text-white">• PROTEÇÃO INTELIGENTE</span>
-                <span className="block text-[#38BDF8]">• MONITORAMENTO TOTAL.</span>
               </h1>
 
               <div className="space-y-2 max-w-xl">
