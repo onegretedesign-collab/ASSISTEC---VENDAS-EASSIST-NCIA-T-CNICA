@@ -2,8 +2,9 @@ import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import {
   ArrowRight,
+  BellRing,
   Camera,
-  Clock,
+  DoorOpen,
   Shield,
   ShieldCheck,
   Smartphone,
@@ -294,61 +295,58 @@ export function HeroSection({
         </div>
       </div>
 
-      {/* BAND 2: Full-Width, Enlarged Dark 5-Column Technical Feature Banner */}
+      {/* BAND 2: Full-Width Dark 5-Column "Serviços Prestados" Banner */}
       <div className="w-full bg-[#13171D] text-white border-t border-slate-800">
         <div className="py-5 sm:py-6 px-6 text-center border-b border-slate-800 bg-[#0D1016]">
           <p className="font-condensed text-2xl sm:text-3xl font-extrabold tracking-[0.16em] uppercase text-white">
-            Recursos Inteligentes para Máxima Segurança
+            Serviços Prestados
           </p>
         </div>
 
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-slate-800">
-          {/* Column 1: CFTV Alta Definição */}
+          {/* Column 1: Câmeras */}
           <div className="flex flex-col justify-between bg-[#181D25]">
             <div className="p-6 sm:p-7 xl:p-9 space-y-3.5">
               <div className="flex items-start gap-3">
                 <Camera className="w-7 h-7 text-[#38BDF8] shrink-0 mt-0.5" />
                 <h2 className="font-condensed text-2xl xl:text-[1.7rem] font-extrabold uppercase leading-tight tracking-wide text-white">
-                  CFTV Full HD &amp; 4K
+                  Câmeras
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Câmeras internas e externas com visão noturna colorida e nitidez impecável.
+                Câmeras Full HD e 4K internas e externas com visão noturna colorida e acesso pelo
+                celular.
               </p>
             </div>
             <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-[#0F172A]">
               <ProductImage
                 src={PRODUCT_IMAGE_PRESETS.hero}
-                alt="Câmeras 4K CFTV Assistec"
+                alt="Instalação de Câmeras de Segurança CFTV Full HD e 4K Assistec"
                 className="w-full h-full object-cover opacity-95"
               />
             </div>
           </div>
 
-          {/* Column 2: 24H Typographic Metric Card */}
-          <div className="flex flex-col justify-between bg-[#12161C] p-6 sm:p-7 xl:p-9">
-            <div className="space-y-3.5">
+          {/* Column 2: Alarmes */}
+          <div className="flex flex-col justify-between bg-[#151A22]">
+            <div className="p-6 sm:p-7 xl:p-9 space-y-3.5">
               <div className="flex items-start gap-3">
-                <Clock className="w-7 h-7 text-[#38BDF8] shrink-0 mt-0.5" />
+                <BellRing className="w-7 h-7 text-[#F97316] shrink-0 mt-0.5" />
                 <h2 className="font-condensed text-2xl xl:text-[1.7rem] font-extrabold uppercase leading-tight tracking-wide text-white">
-                  Gravação Contínua
+                  Alarmes
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Armazenamento seguro em HD dedicado com acesso rápido às gravações anteriores.
+                Centrais de alarme inteligentes, sensores de presença e disparo de alertas direto no
+                smartphone.
               </p>
             </div>
-
-            <div className="py-8 xl:py-10 text-center">
-              <p className="font-condensed text-6xl sm:text-7xl xl:text-8xl font-extrabold tracking-tight text-white font-mono tabular-nums leading-none">
-                24<span className="text-3xl sm:text-4xl text-[#38BDF8] ml-1">H</span>
-              </p>
-              <p className="font-condensed text-base sm:text-lg font-bold tracking-widest uppercase text-slate-200 mt-2">
-                Monitoramento Ativo
-              </p>
-              <p className="text-sm text-slate-400 mt-3 leading-relaxed">
-                Acesso via aplicativo iOS e Android em tempo real.
-              </p>
+            <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-slate-900">
+              <ProductImage
+                src={PRODUCT_IMAGE_PRESETS.serviceAlarme}
+                alt="Central de Alarme e Sensor de Presença Assistec Quirinópolis"
+                className="w-full h-full object-cover opacity-95"
+              />
             </div>
           </div>
 
@@ -358,63 +356,66 @@ export function HeroSection({
               <div className="flex items-start gap-3">
                 <Shield className="w-7 h-7 text-[#F97316] shrink-0 mt-0.5" />
                 <h2 className="font-condensed text-2xl xl:text-[1.7rem] font-extrabold uppercase leading-tight tracking-wide text-white">
-                  Concertina Galvalume
+                  Concertinas
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Simples, Dupla Clipada, Flat e Eletrificada para bloqueio total de muros.
+                Simples, Dupla Clipada, Flat e Eletrificada em aço galvalume para bloqueio total de
+                muros.
               </p>
             </div>
             <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-slate-900">
               <ProductImage
                 src={PRODUCT_IMAGE_PRESETS.concertinaDupla}
-                alt="Concertina Dupla Clipada instalada"
+                alt="Concertina Dupla Clipada instalada sobre muro"
                 category="Concertinas"
                 className="w-full h-full object-cover opacity-95"
               />
             </div>
           </div>
 
-          {/* Column 4: Wi-Fi 360° & Alertas */}
-          <div className="flex flex-col justify-between bg-[#181D25]">
+          {/* Column 4: Portão Eletrônico */}
+          <div className="flex flex-col justify-between bg-[#151A22]">
             <div className="p-6 sm:p-7 xl:p-9 space-y-3.5">
               <div className="flex items-start gap-3">
-                <Smartphone className="w-7 h-7 text-[#38BDF8] shrink-0 mt-0.5" />
+                <DoorOpen className="w-7 h-7 text-[#38BDF8] shrink-0 mt-0.5" />
                 <h2 className="font-condensed text-2xl xl:text-[1.7rem] font-extrabold uppercase leading-tight tracking-wide text-white">
-                  Câmeras Wi-Fi 360°
+                  Portão Eletrônico
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Rotação motorizada, áudio bidirecional e alertas instantâneos de movimento.
+                Venda e instalação de motores rápidos deslizantes e basculantes com controle remoto e
+                automação.
               </p>
             </div>
-            <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-slate-200">
+            <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-slate-900">
               <ProductImage
-                src={PRODUCT_IMAGE_PRESETS.cameraWifi360}
-                alt="Câmera Wi-Fi 360 graus externa"
-                className="w-full h-full object-cover"
+                src={PRODUCT_IMAGE_PRESETS.servicePortao}
+                alt="Motor e automação de portão eletrônico deslizante Assistec"
+                className="w-full h-full object-cover opacity-95"
               />
             </div>
           </div>
 
-          {/* Column 5: Kits & Manutenção */}
+          {/* Column 5: Assistência */}
           <div className="flex flex-col justify-between bg-[#181D25]">
             <div className="p-6 sm:p-7 xl:p-9 space-y-3.5">
               <div className="flex items-start gap-3">
                 <Wrench className="w-7 h-7 text-[#F97316] shrink-0 mt-0.5" />
                 <h2 className="font-condensed text-2xl xl:text-[1.7rem] font-extrabold uppercase leading-tight tracking-wide text-white">
-                  Kits &amp; Manutenção
+                  Assistência
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                Configuração de DVR/NVR, fontes estabilizadas e suporte local especializado.
+                Manutenção técnica preventiva e corretiva, configuração de DVR/NVR e suporte local
+                especializado.
               </p>
             </div>
-            <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-slate-200">
+            <div className="h-52 sm:h-60 xl:h-68 overflow-hidden border-t border-slate-800 bg-slate-900">
               <ProductImage
-                src={PRODUCT_IMAGE_PRESETS.dvrFonte}
-                alt="DVR 8 canais e Fonte Colmeia 12V"
-                className="w-full h-full object-cover"
+                src={PRODUCT_IMAGE_PRESETS.serviceAssistencia}
+                alt="Assistência técnica especializada em segurança eletrônica Assistec"
+                className="w-full h-full object-cover opacity-95"
               />
             </div>
           </div>

@@ -13,6 +13,9 @@ export const PRODUCT_IMAGE_PRESETS = {
   concertinaDupla: '/src/assets/images/prod_concertina_dupla_1795806204497.jpg',
   cameraWifi360: '/src/assets/images/prod_camera_wifi360_1795806204546.jpg',
   dvrFonte: '/src/assets/images/prod_dvr_fonte_1795806204511.jpg',
+  serviceAlarme: '/src/assets/images/service_alarme_1795823134470.jpg',
+  servicePortao: '/src/assets/images/service_portao_eletronico_1795823135733.jpg',
+  serviceAssistencia: '/src/assets/images/service_assistencia_tecnica_1795823136009.jpg',
 };
 
 const STORAGE_KEYS = {

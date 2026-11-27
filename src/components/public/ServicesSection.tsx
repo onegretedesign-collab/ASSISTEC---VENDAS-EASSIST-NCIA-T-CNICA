@@ -137,6 +137,117 @@ export function ServicesSection({ onSelectServiceQuote }: ServicesSectionProps) 
           </article>
         </div>
 
+        {/* 3-Column Visual Cards for Alarmes, Portão Eletrônico & Assistência Técnica */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+          {/* Card 1: Alarmes */}
+          <article className="bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div className="h-48 sm:h-52 bg-slate-100 overflow-hidden border-b border-slate-200">
+              <ProductImage
+                src={PRODUCT_IMAGE_PRESETS.serviceAlarme}
+                alt="Central de Alarme e Sensor de Presença Assistec Quirinópolis"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <div className="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div className="flex items-center gap-2 text-[#F97316] mb-2">
+                  <BellRing className="w-4 h-4 shrink-0" />
+                  <span className="text-[11px] font-bold uppercase tracking-wider">
+                    Sensores &amp; Central Inteligente
+                  </span>
+                </div>
+                <h3 className="font-condensed text-2xl font-extrabold uppercase leading-tight tracking-tight text-[#0F172A]">
+                  ALARMES RESIDENCIAIS E COMERCIAIS
+                </h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Centrais com sensores infravermelhos de alta precisão, sirenes de alta potência e
+                  notificações em tempo real no aplicativo.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => onSelectServiceQuote('ambos')}
+                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0284C7] hover:text-[#0F172A] transition-colors self-start"
+              >
+                <span>Orçar sistema de alarme</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+          </article>
+
+          {/* Card 2: Portão Eletrônico */}
+          <article className="bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div className="h-48 sm:h-52 bg-slate-100 overflow-hidden border-b border-slate-200">
+              <ProductImage
+                src={PRODUCT_IMAGE_PRESETS.servicePortao}
+                alt="Motor e automação de portão eletrônico deslizante Assistec"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <div className="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div className="flex items-center gap-2 text-[#0284C7] mb-2">
+                  <DoorOpen className="w-4 h-4 shrink-0" />
+                  <span className="text-[11px] font-bold uppercase tracking-wider">
+                    Motores Rápidos &amp; Automação
+                  </span>
+                </div>
+                <h3 className="font-condensed text-2xl font-extrabold uppercase leading-tight tracking-tight text-[#0F172A]">
+                  PORTÃO ELETRÔNICO
+                </h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Instalação e manutenção de motores deslizantes, basculantes e pivotantes com
+                  abertura ultrarrápida, controles codificados e fotocélula.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => onSelectServiceQuote('ambos')}
+                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#0284C7] hover:text-[#0F172A] transition-colors self-start"
+              >
+                <span>Orçar portão eletrônico</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+          </article>
+
+          {/* Card 3: Assistência Técnica */}
+          <article className="bg-white border border-slate-200 rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div className="h-48 sm:h-52 bg-slate-100 overflow-hidden border-b border-slate-200">
+              <ProductImage
+                src={PRODUCT_IMAGE_PRESETS.serviceAssistencia}
+                alt="Assistência técnica especializada em segurança eletrônica Assistec"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <div className="p-6 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div className="flex items-center gap-2 text-[#F97316] mb-2">
+                  <Wrench className="w-4 h-4 shrink-0" />
+                  <span className="text-[11px] font-bold uppercase tracking-wider">
+                    Suporte Local em Quirinópolis
+                  </span>
+                </div>
+                <h3 className="font-condensed text-2xl font-extrabold uppercase leading-tight tracking-tight text-[#0F172A]">
+                  ASSISTÊNCIA TÉCNICA
+                </h3>
+                <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                  Diagnóstico rápido, manutenção preventiva e corretiva em câmeras, DVR/NVR,
+                  alarmes, cercas e motores de portão com garantia local.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => onSelectServiceQuote('ambos')}
+                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#F97316] hover:text-[#0F172A] transition-colors self-start"
+              >
+                <span>Solicitar visita técnica</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            </div>
+          </article>
+        </div>
+
         {/* Clean White 8-Item Solutions Strip ("WHAT'S IN THE BOX" horizontal icon grid rhythm) */}
         <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
